@@ -1,4 +1,4 @@
-# git-lab-karsakova (ветка main)
+# git-lab-karsakova
 
 Лабораторные работы по информатике и программированию.
 
