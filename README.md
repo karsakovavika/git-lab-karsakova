@@ -1,4 +1,4 @@
-# git-lab-karsakova
+# git-lab-karsakova (ветка conflict-demo)
 
 Лабораторные работы по информатике и программированию.
 
