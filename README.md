@@ -1,2 +1,1 @@
-# git-lab-karsakova
-лб по инфе и проге
+# Лабораторные работы по Git и GitHub
