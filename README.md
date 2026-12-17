@@ -22,7 +22,7 @@
 ## Пройденные курсы
 
 - [Курс 1](certificates/course-1.pdf) — Системы контроля версий (GIT)
-- [Курс 2](certificates/course-2.pdf) — Основы Git и GitHub
+- [Курс 2](certificates/course-2.png) — Основы Git и GitHub
 
 ## GitHub Pages
 
