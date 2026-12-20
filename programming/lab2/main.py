@@ -9,3 +9,5 @@ def factorial(n):
 
 if __name__ == "__main__":
     print("5! =", factorial(5))
+
+# Пример: factorial(5) -> 120
