@@ -18,6 +18,7 @@
 ### Программирование
 - [Лабораторная 1](programming/lab1/README.md)
 - [Лабораторная 2](programming/lab2/README.md)
+- [Лабораторная 3](programming/lab3/README.md)
 
 ## Пройденные курсы
 
