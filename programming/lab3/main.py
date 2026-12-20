@@ -11,3 +11,5 @@ if __name__ == "__main__":
     print(count_words(text))
 
 # Пример: count_words("hello world hello") -> {'hello': 2, 'world': 1}
+
+# Функция возвращает словарь с количеством вхождений
