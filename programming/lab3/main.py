@@ -9,3 +9,5 @@ def count_words(text):
 if __name__ == "__main__":
     text = "hello world hello"
     print(count_words(text))
+
+# Пример: count_words("hello world hello") -> {'hello': 2, 'world': 1}
