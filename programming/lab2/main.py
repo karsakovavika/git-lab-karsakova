@@ -1,3 +1,4 @@
+#1
 def gaz(p = None, v = None, n = None, t =  None, r = 8.31):
     if p is None:
         return n * r * t / v
@@ -16,6 +17,7 @@ print(v)
 print(n)
 print(t)
 
+#2
 def words(text, **kwards):
     stop_words = kwards.get('stop_words',[])
     words = text.split()
@@ -26,8 +28,9 @@ def words(text, **kwards):
     return ' '.join(result)
 text = 'Я учусь в ЧГУ'
 f = words(text, stop_words = ['в'])
-# print(f)
+print(f)
 
+#3
 def f(text):
     result = [word for word in text.split() if len(word) > 4]
     return result
