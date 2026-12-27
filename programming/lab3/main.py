@@ -1,15 +1,20 @@
-# Лабораторная 3: подсчёт слов в строке
-def count_words(text):
-    words = text.split()
-    result = {}
-    for w in words:
-        result[w] = result.get(w, 0) + 1
-    return result
+import math
 
-if __name__ == "__main__":
-    text = "hello world hello"
-    print(count_words(text))
+y = float(input())
+k = float(input())
+x = float(input())
+u = math.e ** y + 7.355 * k ** 2 + (math.sin(x)) ** 2
+print(u)
 
-# Пример: count_words("hello world hello") -> {'hello': 2, 'world': 1}
+t = float(input())
+y = float(input())
+z = (2 * t + y * math.cos(t)) / (y + 4.831) ** (1 / 2)
+print(z)
 
-# Функция возвращает словарь с количеством вхождений
+b = float(input())
+b = 1.3
+x = 2.8
+a = b ** 3 + abs(b)
+c = a ** 2 + b ** (1 / 2)
+y = math.e ** x + 5.8 ** c
+print(y, c, a)
