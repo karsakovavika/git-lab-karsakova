@@ -10,10 +10,10 @@
 
 ## Структура репозитория
 
-- `informatics/` — работы по информатике
-- `programming/` — работы по программированию
-- `certificates/` — сертификаты о прохождении курсов
-- `docs/` — страница проекта (GitHub Pages)
+- [informatics/](informatics/) — работы по информатике
+- [programming/](programming/) — работы по программированию
+- [certificates/](certificates/) — сертификаты о прохождении курсов
+- [docs/](docs/) — страница проекта (GitHub Pages)
 
 ## Лабораторные работы
 
